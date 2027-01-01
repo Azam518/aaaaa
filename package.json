@@ -1,0 +1,14 @@
+{
+  "name": "losthaven-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --preview",
+    "build": "node --check server.js",
+    "password": "node server/password.js"
+  },
+  "dependencies": { "firebase": "^12.0.0" }
+}

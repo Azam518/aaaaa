@@ -1,0 +1,12 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // One folder is open, and only the server of this site knows its name (KEY in config.js). Everything else is closed.
+    match /losthaven_store/{key}/{space}/{name} {
+      allow read, write: if key == "F8Rq24Ka0m7pMdyOqjG6TpNc8FcZTGXUVxVvxRu4IcKKG59s";
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
